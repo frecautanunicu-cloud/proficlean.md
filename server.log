@@ -1,0 +1,17 @@
+
+> my-v0-project@0.1.0 dev
+> next dev
+
+  ▲ Next.js 14.2.16
+  - Local:        http://localhost:3000
+
+ ✓ Starting...
+ ✓ Ready in 1749ms
+ ○ Compiling /_not-found ...
+ ✓ Compiled /_not-found in 11.3s (485 modules)
+ GET /admin/dashboard 404 in 11645ms
+ ✓ Compiled in 243ms (244 modules)
+ ✓ Compiled in 302ms (228 modules)
+ ○ Compiling /admin/dashboard ...
+ ✓ Compiled /admin/dashboard in 2.2s (558 modules)
+ GET /admin/dashboard 200 in 2486ms
